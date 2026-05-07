@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de CEP</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>Consulta de CEP</h1>
+
+            <p class="descricao">
+                Digite o CEP para preencher automaticamente o endereço.
+            </p>
+
+            <form action="salvar.php" method="POST">
+
+                <div class="grupo-input">
+                    <label>CEP</label>
+                    <input
+                        type="text"
+                        id="cep"
+                        name="cep"
+                        maxlength="9"
+                        placeholder="00000-000"
+                        required
+                    >
+                </div>
+
+                <div class="grupo-input">
+                    <label>Logradouro</label>
+                    <input type="text" id="logradouro" name="logradouro" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label>Bairro</label>
+                    <input type="text" id="bairro" name="bairro" required>
+                </div>
+
+                <div class="linha">
+
+                    <div class="grupo-input cidade">
+                        <label>Cidade</label>
+                        <input type="text" id="cidade" name="cidade" required>
+                    </div>
+
+                    <div class="grupo-input estado">
+                        <label>Estado</label>
+                        <input type="text" id="estado" name="estado" required>
+                    </div>
+
+                </div>
+
+                <div class="linha">
+
+                    <div class="grupo-input numero">
+                        <label>Número</label>
+                        <input type="text" name="numero" required>
+                    </div>
+
+                    <div class="grupo-input complemento">
+                        <label>Complemento</label>
+                        <input type="text" name="complemento">
+                    </div>
+
+                </div>
+
+                <button type="submit">
+                    Salvar Endereço
+                </button>
+
+                <div id="status"></div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
